@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Dark rounded background -->
+  <rect width="32" height="32" rx="6" fill="#1A1A1C"/>
+  <!-- Three italic amber bars — visual shorthand for the "lli" in the Palliser Grid wordmark -->
+  <g fill="#FEB101">
+    <!-- each bar: 4.5 wide, ~20 tall, slanted ~12° -->
+    <polygon points="5,26 9.5,26 12,6 7.5,6"/>
+    <polygon points="13,26 17.5,26 20,6 15.5,6"/>
+    <polygon points="21,26 25.5,26 28,6 23.5,6"/>
+  </g>
+</svg>
